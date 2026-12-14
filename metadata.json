@@ -1,0 +1,6 @@
+{
+  "name": "BUBU",
+  "description": "Continuous JARVIS-style voice and screen-aware Android AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

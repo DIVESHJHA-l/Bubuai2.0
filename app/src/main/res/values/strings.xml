@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">BUBU</string>
+    <string name="accessibility_service_label">BUBU Screen &amp; Voice Agent</string>
+    <string name="accessibility_service_description">Allows BUBU to read visible screen text, inspect UI elements, and perform voice-commanded taps, typing, scrolling, and navigation when requested by the owner.</string>
+
+    <string name="nav_core">Core</string>
+    <string name="nav_vision">Vision</string>
+    <string name="nav_settings">System</string>
+
+    <string name="notification_channel_name">BUBU Continuous Voice Engine</string>
+    <string name="notification_channel_description">Indicates when BUBU microphone standby or active voice session is running in the background.</string>
+    <string name="notification_action_activate">Wake</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_resume">Resume</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <string name="status_idle">STANDBY OFF</string>
+    <string name="status_standby">SILENT WAKE-WORD</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_thinking">PLANNING</string>
+    <string name="status_acting">ACTING ON SCREEN</string>
+    <string name="status_speaking">SPEAKING • BARGE-IN READY</string>
+    <string name="status_confirm">AWAITING CONFIRMATION</string>
+
+    <string name="action_start_background">Start Background Assistant</string>
+    <string name="action_stop_background">Stop Background Assistant</string>
+    <string name="action_wake_now">Start Voice Session</string>
+    <string name="action_end_session">End Session</string>
+    <string name="action_interrupt">Interrupt</string>
+    <string name="action_confirm_yes">Confirm</string>
+    <string name="action_confirm_no">Cancel</string>
+    <string name="action_inspect_screen">Inspect Active Screen</string>
+    <string name="action_grant_projection">Enable Visual Capture</string>
+    <string name="action_stop_projection">Stop Visual Capture</string>
+    <string name="action_open_accessibility">Open Accessibility Settings</string>
+    <string name="action_request_mic">Grant Microphone</string>
+    <string name="action_request_notifications">Grant Notifications</string>
+    <string name="action_open_battery">Battery Settings</string>
+
+    <string name="hint_command_input">Type or speak a command to BUBU...</string>
+    <string name="cd_send_command">Send command</string>
+    <string name="cd_voice_core">BUBU Voice Core</string>
+    <string name="cd_hud_backdrop">Telemetry horizon backdrop</string>
+</resources>
